@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Language" content="zh">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guang Studio</title>
+    <!-- Favicon -->
+    <link rel="stylesheet" href="../output.css" />
+    <link rel="stylesheet" href="../styles.css" />
+    <!-- Start - Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Signika:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montagu+Slab:opsz,wght@16..144,100;16..144,200;16..144,300;16..144,400;16..144,500;16..144,600;16..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- End - Fonts -->
+    <!-- Start - Fancybox Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.6.3.min.js"
+      integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU="
+      crossorigin="anonymous"
+    ></script>
+    <!-- End - Fancybox Scripts -->
+  </head>
+  <body
+    class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500"
+  >
+    <!-- Navbar -->
+    <header class="flex w-full overflow-hidden pt-10 pb-1">
+      <!-- Navbar -->
+      <nav id="nav" role="navigation" class="w-full">
+        <div
+          class="container mx-auto flex flex-wrap items-center md:flex-no-wrap"
+        >
+          <div class="mr-4 md:mr-8">
+            <a href="index.html" class="text-2xl signika"
+              ><b>GUANG STUDIO</b>
+            </a>
+          </div>
+          <div class="ml-auto md:hidden">
+            <button onclick="menuToggle()" type="button">
+              <svg
+                class="h-5 w-5 fill-current text-black dark:text-white"
+                viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <title>Menu</title>
+                <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"></path>
+              </svg>
+            </button>
+          </div>
+          <div
+            id="menu"
+            class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center"
+          >
+            <ul
+              id="ulMenu"
+              class="flex flex-col duration-300 ease-out sm:transition-none mt-5 mx-4 md:flex-row md:items-center md:mx-0 md:ml-auto md:mt-0 md:pt-0 md:border-0"
+            >
+              <li class="group transition duration-300 ml-5">
+                <a href="portfolio.html" class="signika text-2xl"
+                  >作品集
+                  <span
+                    class="hidden md:block h-0.5 bg-black dark:bg-white"
+                  ></span>
+                </a>
+              </li>
+              <li class="group transition duration-300 ml-5">
+                <a href="about_me.html" class="signika text-2xl"
+                  >关于我们
+                  <span
+                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"
+                  ></span
+                ></a>
+              </li>
+              <li class="group transition duration-300 ml-5">
+                <a href="contact.html" class="signika text-2xl"
+                  >联系我们
+                  <span
+                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"
+                  ></span>
+                </a>
+              </li>
+              <li class="group transition duration-300 ml-5">
+                <button id="toggle-language" type="button" class="signika text-xl">English</button>
+                <span
+                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"
+                ></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Content -->
+    <div class="pt-10 pt-8 container mx-auto flex flex-wrap items-center md:flex-no-wrap">
+      <div class="mr-4 md:mr-8">
+        <a class="text-4xl signika"
+          ><b>作品集</b>
+        </a>
+      </div>
+      <div
+      id="menuSub"
+      class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center"
+    >
+      <ul
+        id="ulMenuSub"
+        class="flex flex-col duration-300 ease-out sm:transition-none mt-5 mx-4 md:flex-row md:items-center md:mx-0 md:ml-auto md:mt-0 md:pt-0 md:border-0"
+      >
+        <li class="ml-5">
+          <a href="#kids-and-parents" class="signika text-xl category"
+            >儿童与亲子
+          </a>
+        </li>
+        <li class="ml-5">
+          <a href="#family-and-friends" class="signika text-xl category"
+            >家庭和亲友
+          </a>
+        </li>
+        <li class="ml-5">
+          <a href="#word-and-business" class="signika text-xl category"
+            >工作与商务
+          </a>
+        </li>
+        <li class=" ml-5">
+          <a href="#art-and-fashion" class="signika text-xl category"
+            >艺术与时尚
+          </a>
+        </li>
+        <li class="ml-5">
+          <a href="#landscapes-and-still-lifes" class="signika text-xl category"
+            >风景和静物
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div id="categories"></div>
+  </div>
+  <!-- Back to top button -->
+  <button type="button" data-mdb-ripple="true" data-mdb-ripple-color="light" class="inline-block p-3 bg-red-600 text-white font-medium text-xs leading-tight uppercase rounded-full shadow-md hover:bg-red-700 hover:shadow-lg focus:bg-red-700 focus:shadow-lg focus:outline-none focus:ring-0 active:bg-red-800 active:shadow-lg transition duration-150 ease-in-out bottom-5 right-5" id="btn-back-to-top">
+  <svg aria-hidden="true" focusable="false" data-prefix="fas" class="w-4 h-4" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M34.9 289.5l-22.2-22.2c-9.4-9.4-9.4-24.6 0-33.9L207 39c9.4-9.4 24.6-9.4 33.9 0l194.3 194.3c9.4 9.4 9.4 24.6 0 33.9L413 289.4c-9.5 9.5-25 9.3-34.3-.4L264 168.6V456c0 13.3-10.7 24-24 24h-32c-13.3 0-24-10.7-24-24V168.6L69.2 289.1c-9.3 9.8-24.8 10-34.3.4z"></path></svg>
+</button>
+    <!-- Footer -->
+    <footer>
+      <div class="max-w-screen-xl py-14 mx-auto">
+        <div class="grid grid-cols-1 gap-4 text-center mx-auto">
+          <div>
+            <p class="signika"><b>GUANG STUDIO</b></p>
+          </div>
+        </div>
+        <p class="mt-8 text-sm text-gray-600 text-center">
+          © 2023 Guang Studio LLC All Rights Reserved.
+        </p>
+        <p class="mt-2 text-xs text-gray-600 text-center">
+          Website Developed by
+          <a
+          href="https://www.linkedin.com/in/linyisabrinali/"
+          class="underline"
+          >Linyi Li</a
+        >, adapted from
+        <a
+          href="https://github.com/JoaoFranco03/photography-portfolio"
+          class="underline"
+          >Github</a
+        >
+        </p>
+      </div>
+    </footer>
+    <!-- Script for the LightBox -->
+    <script>
+      Fancybox.bind("[data-fancybox]", {});
+    </script>
+    <script src="../fade_in.js"></script>
+    <script src="../menu.js"></script>
+    <script src="../categories.js"></script>
+    <script src="../language-toggle.js"></script>
+    <script src="../scroll-to-top.js"></script>
+  </body>
+</html>

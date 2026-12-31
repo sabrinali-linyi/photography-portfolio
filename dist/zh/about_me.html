@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Language" content="zh">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GS - 关于我们</title>
+    <!-- Favicon -->
+    <link rel="stylesheet" href="../output.css" />
+    <link rel="stylesheet" href="../styles.css" />
+    <!-- Start - Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Signika:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montagu+Slab:opsz,wght@16..144,100;16..144,200;16..144,300;16..144,400;16..144,500;16..144,600;16..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- End - Fonts -->
+  </head>
+  <body
+    class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500"
+  >
+    <!-- Navbar -->
+    <header class="flex w-full overflow-hidden pt-10 pb-1">
+      <nav id="nav" role="navigation" class="w-full">
+        <div
+          class="container mx-auto flex flex-wrap items-center md:flex-no-wrap"
+        >
+          <div class="mr-4 md:mr-8">
+            <a href="index.html" class="text-2xl signika"
+              ><b>GUANG STUDIO</b>
+            </a>
+          </div>
+          <div class="ml-auto md:hidden">
+            <button onclick="menuToggle()" type="button">
+              <svg
+                class="h-5 w-5 fill-current text-black dark:text-white"
+                viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <title>Menu</title>
+                <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"></path>
+              </svg>
+            </button>
+          </div>
+          <div
+            id="menu"
+            class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center"
+          >
+            <ul
+              id="ulMenu"
+              class="flex flex-col duration-300 ease-out sm:transition-none mt-5 mx-4 md:flex-row md:items-center md:mx-0 md:ml-auto md:mt-0 md:pt-0 md:border-0"
+            >
+              <li class="group transition duration-300 ml-5">
+                <a href="portfolio.html" class="signika text-2xl"
+                  >作品集
+                  <span
+                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"
+                  ></span>
+                </a>
+              </li>
+              <li class="group transition duration-300 ml-5">
+                <a href="about_me.html" class="signika text-2xl"
+                  >关于我们
+                  <span
+                    class="hidden md:block h-0.5 bg-black dark:bg-white"
+                  ></span
+                ></a>
+              </li>
+              <li class="group transition duration-300 ml-5">
+                <a href="contact.html" class="signika text-2xl"
+                  >联系我们
+                  <span
+                    class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"
+                  ></span>
+                </a>
+              </li>
+              <li class="group transition duration-300 ml-5">
+                <button id="toggle-language" type="button" class="signika text-xl">English</button>
+                <span
+                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white"
+                ></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Content -->
+    <div class="container mx-auto">
+      <h1 class="text-4xl pt-10 pb-8"><b>关于我们</b></h1>
+      <div class="grid grid-cols-2 gap-16">
+        <img
+          src="../assets/Avatar.png"
+          alt=""
+          class="col-span-2 md:col-span-1 rounded flex flex-col w-full object-cover h-auto"
+        />
+        <section class="col-span-2 md:col-span-1 my-auto">
+          <!-- <p class="text-3xl mb-6">Hello there, I'm Guang 👋</p> -->
+          <p class="text-lg mb-4">
+            Guang Studio 是一家专门从事高质量图片和视频制作服务的影像工作室，拥有经验丰富，技术高超的专业团队，常年服务于北美地区的<b>人像摄影、商旅摄影、视频短片和广告制作。</b>
+          </p>
+          <p class="text-lg mb-4">
+            Guang Studio 的摄影师均来自于中国影视行业的顶尖从业人员，对光线、构图和色彩的表达都是以电影的画质为标准，
+            其艺术水准超群的摄影作品带给了客户明星般的影像体验，让客户在惊喜中重新审视自己的形象和社会定位，以及家庭、婚姻和亲友间美妙的情感联系，因此受到了客户广泛的喜爱和欢迎。
+          </p>
+          <p class="text-lg mb-4">
+            同时，Guang Studio可以让您以合理的价格获得一流的私人影像定制。如果您希望让您的家人、爱人、朋友和雇主看到您最自信、最可爱、最富有魅力的形象，那就尽快联系Guang Studio，获得您私人定制的超级影像吧！
+          </p>
+        </section>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+      <div class="max-w-screen-xl py-14 mx-auto">
+        <div class="grid grid-cols-1 gap-4 text-center mx-auto">
+          <div>
+            <p class="signika"><b>GUANG STUDIO</b></p>
+          </div>
+        </div>
+        <p class="mt-8 text-sm text-gray-600 text-center">
+          © 2023 Guang Studio LLC All Rights Reserved.
+        </p>
+        <p class="mt-2 text-xs text-gray-600 text-center">
+          Website Developed by
+          <a
+          href="https://www.linkedin.com/in/linyisabrinali/"
+          class="underline"
+          >Linyi Li</a
+        >, adapted from
+        <a
+          href="https://github.com/JoaoFranco03/photography-portfolio"
+          class="underline"
+          >Github</a
+        >
+        </p>
+      </div>
+    </footer>
+    <script src="../fade_in.js"></script>
+    <script src="../menu.js"></script>
+    <script src="../language-toggle.js"></script>
+  </body>
+</html>

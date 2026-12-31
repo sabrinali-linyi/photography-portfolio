@@ -1,6 +1,5 @@
 // Getting hamburguer menu in small screens
 const menu = document.getElementById("menu");
-const ulMenu = document.getElementById("ulMenu");
 
 function menuToggle() {
   menu.classList.toggle("h-32");
